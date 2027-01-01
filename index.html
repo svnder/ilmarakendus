@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ilm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Ilm</h1>
+    <nav id="cities" class="cities" aria-label="Vali linn"></nav>
+  </header>
+
+  <main>
+    <section class="now" aria-live="polite">
+      <div>
+        <p id="city" class="now-city"></p>
+        <p id="temp" class="now-temp"></p>
+        <p id="condition" class="now-condition"></p>
+      </div>
+      <div id="icon" class="now-icon" aria-hidden="true"></div>
+      <dl id="details" class="details"></dl>
+    </section>
+
+    <section>
+      <h2>Järgmised 24 tundi</h2>
+      <div id="hours" class="hours" tabindex="0" role="group" aria-label="Tunnid, keritav"></div>
+    </section>
+
+    <section>
+      <h2>7 päeva</h2>
+      <ol id="days" class="days"></ol>
+    </section>
+  </main>
+
+  <footer>Näidisandmed, mitte päris ilmaprognoos.</footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
